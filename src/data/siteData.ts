@@ -1,7 +1,11 @@
+import crawlerImg from '../assets/images/crawler_crane_infrastructure_1795274136313.jpg';
+import structuralImg from '../assets/images/structural_steel_installation_1795274133966.jpg';
+import warehouseImg from '../assets/images/warehouse_heavy_loading_1795274135231.jpg';
+
 export const IMAGES = {
-  crawler: '/src/assets/images/crawler_crane_infrastructure_1795274136313.jpg',
-  structural: '/src/assets/images/structural_steel_installation_1795274133966.jpg',
-  warehouse: '/src/assets/images/warehouse_heavy_loading_1795274135231.jpg',
+  crawler: crawlerImg,
+  structural: structuralImg,
+  warehouse: warehouseImg,
 } as const;
 
 export const COMPANY_INFO = {
